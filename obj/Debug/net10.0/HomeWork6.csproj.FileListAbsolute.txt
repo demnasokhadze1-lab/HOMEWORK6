@@ -1,0 +1,17 @@
+C:\Users\user\source\repos\MY_FIRST_PROJECT\HomeWork6\bin\Debug\net10.0\HomeWork6.exe
+C:\Users\user\source\repos\MY_FIRST_PROJECT\HomeWork6\bin\Debug\net10.0\HomeWork6.deps.json
+C:\Users\user\source\repos\MY_FIRST_PROJECT\HomeWork6\bin\Debug\net10.0\HomeWork6.runtimeconfig.json
+C:\Users\user\source\repos\MY_FIRST_PROJECT\HomeWork6\bin\Debug\net10.0\HomeWork6.runtimeconfig.dev.json
+C:\Users\user\source\repos\MY_FIRST_PROJECT\HomeWork6\bin\Debug\net10.0\HomeWork6.dll
+C:\Users\user\source\repos\MY_FIRST_PROJECT\HomeWork6\bin\Debug\net10.0\HomeWork6.pdb
+C:\Users\user\source\repos\MY_FIRST_PROJECT\HomeWork6\obj\Debug\net10.0\HomeWork6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\MY_FIRST_PROJECT\HomeWork6\obj\Debug\net10.0\HomeWork6.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\MY_FIRST_PROJECT\HomeWork6\obj\Debug\net10.0\HomeWork6.AssemblyInfo.cs
+C:\Users\user\source\repos\MY_FIRST_PROJECT\HomeWork6\obj\Debug\net10.0\HomeWork6.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\MY_FIRST_PROJECT\HomeWork6\obj\Debug\net10.0\HomeWork6.sourcelink.json
+C:\Users\user\source\repos\MY_FIRST_PROJECT\HomeWork6\obj\Debug\net10.0\HomeWork6.dll
+C:\Users\user\source\repos\MY_FIRST_PROJECT\HomeWork6\obj\Debug\net10.0\refint\HomeWork6.dll
+C:\Users\user\source\repos\MY_FIRST_PROJECT\HomeWork6\obj\Debug\net10.0\HomeWork6.pdb
+C:\Users\user\source\repos\MY_FIRST_PROJECT\HomeWork6\obj\Debug\net10.0\HomeWork6.genruntimeconfig.cache
+C:\Users\user\source\repos\MY_FIRST_PROJECT\HomeWork6\obj\Debug\net10.0\ref\HomeWork6.dll
+C:\Users\user\source\repos\MY_FIRST_PROJECT\HomeWork6\obj\Debug\net10.0\HomeWork6.csproj.Up2Date
